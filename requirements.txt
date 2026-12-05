@@ -1,4 +1,4 @@
-Flask==2.0.3
-selenium==3.141.0
-undetected_chromedriver==3.0.6
+Flask
+selenium
+undetected_chromedriver
 gunicorn
