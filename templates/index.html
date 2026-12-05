@@ -12,8 +12,8 @@
       --bg: #07040a;
       --fg: #f5e8d3;
       --muted: #cbb99d;
-      --glass: rgba(18, 10, 14, 0.72);
-      --glass-strong: rgba(14, 8, 12, 0.85);
+      --glass: rgba(18, 10, 14, 0.38);
+      --glass-strong: rgba(14, 8, 12, 0.58);
       --border: rgba(240, 208, 120, 0.28);
       --gold: #f0d078;
       --accent: #d92b3a;
@@ -61,7 +61,7 @@
       inset: 0;
       pointer-events: none;
       background:
-        radial-gradient(ellipse at 50% 50%, rgba(7, 4, 10, 0.25) 35%, rgba(7, 4, 10, 0.78) 100%),
+        radial-gradient(ellipse at 50% 50%, rgba(7, 4, 10, 0.08) 35%, rgba(7, 4, 10, 0.55) 100%),
         repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.08) 0 1px, transparent 1px 5px);
     }
 
@@ -86,8 +86,6 @@
       flex-wrap: wrap;
       gap: 12px;
       background: var(--glass);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px 20px;
@@ -135,8 +133,6 @@
 
     .stat-card {
       background: var(--glass);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px 18px;
@@ -169,8 +165,6 @@
 
     .panel {
       background: var(--glass);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 20px;
