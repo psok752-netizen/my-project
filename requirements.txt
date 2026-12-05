@@ -1,4 +1,6 @@
-Flask
+flask
+requests
 selenium
-undetected_chromedriver
+undetected-chromedriver
 gunicorn
+setuptools
