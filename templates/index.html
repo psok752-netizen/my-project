@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title> Eye TikTok Bot </title>
+  <title>Crimson Eye TikTok Bot Dashboard</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
@@ -333,6 +333,55 @@
       color: var(--muted);
       opacity: 0.75;
     }
+
+    @keyframes rainbowText {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .app-shell h1,
+    .app-shell h2,
+    .app-shell p,
+    .app-shell label,
+    .app-shell .stat-label,
+    .app-shell .stat-value,
+    .app-shell .badge,
+    .app-shell .btn,
+    .app-shell .url-text,
+    .app-shell .btn-remove,
+    .app-shell .toast,
+    .app-shell .bg-hint,
+    .app-shell .log-box,
+    .app-shell textarea,
+    .app-shell input {
+      background-image: linear-gradient(
+        90deg,
+        #ff3b30,
+        #ff9500,
+        #ffcc00,
+        #34c759,
+        #00c7be,
+        #0a84ff,
+        #bf5af2,
+        #ff3b30
+      );
+      background-size: 300% 100%;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbowText 5s linear infinite;
+    }
+
+    .app-shell textarea::placeholder,
+    .app-shell input::placeholder {
+      -webkit-text-fill-color: transparent;
+      background-image: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff, #b56cff);
+      background-size: 200% 100%;
+      background-clip: text;
+      -webkit-background-clip: text;
+      animation: rainbowText 5s linear infinite;
+    }
   </style>
 </head>
 <body>
@@ -345,8 +394,8 @@
   <div class="app-shell">
     <header>
       <div class="title-box">
-        <h1>🎄 TikTok Automation Dashboard</h1>
-        <p>គ្រប់គ្រង Target TikTok Links និងដំណើរការ Bot លើផ្ទៃខាងក្រោយ Crimson Eye</p>
+        <h1>$$ TikTok Automation Dashboard $$</h1>
+        <p>TikTok Automation bot boost views and engagement by @BenSmosSne</p>
       </div>
       <span id="statusBadge" class="badge stopped">បានផ្អាក (Stopped)</span>
     </header>
@@ -393,7 +442,7 @@
       </div>
     </div>
 
-    <div class="bg-hint">ផ្ទៃខាងក្រោយ Crimson ASCII Eye អាចតាមដានទីតាំងកណ្ដុររបស់អ្នក</div>
+    <div class="bg-hint">@BenSmosSne</div>
   </div>
 
   <!-- Disable the previous Pixel Christmas background animation. -->
